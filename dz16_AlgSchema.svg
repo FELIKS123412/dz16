@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1180" viewBox="0 0 920 1180">
+<rect width="920" height="1180" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/></marker></defs>
+<rect x="210.0" y="31.0" width="200" height="48" rx="24.0" ry="24.0" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="59.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Начало</text>
+<polygon points="168.0,117.0 488.0,117.0 452.0,173.0 132.0,173.0" fill="#f0fdf4" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="149.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Ввод n, m</text>
+<polygon points="310,212.0 480.0,260 310,308.0 140.0,260" fill="#fef9c3" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="254.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">1 &lt;= n &lt;= MAX_N и</text>
+<text x="310" y="274.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">1 &lt;= m &lt;= MAX_M ?</text>
+<polygon points="603.0,229.0 873.0,229.0 837.0,291.0 567.0,291.0" fill="#fef2f2" stroke="#1e293b" stroke-width="2"/>
+<text x="720" y="254.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Вывод сообщения</text>
+<text x="720" y="274.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">об ошибке</text>
+<rect x="100.0" y="353.0" width="420" height="64" fill="#f5f3ff" stroke="#1e293b" stroke-width="2"/>
+<line x1="114.0" y1="353.0" x2="114.0" y2="417.0" stroke="#1e293b" stroke-width="2"/>
+<line x1="506.0" y1="353.0" x2="506.0" y2="417.0" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="379.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">fill_matrix(a, n, m)</text>
+<text x="310" y="399.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Заполнение матрицы случайными числами</text>
+<polygon points="148.0,462.0 508.0,462.0 472.0,518.0 112.0,518.0" fill="#f0fdf4" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="494.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Вывод исходной матрицы a</text>
+<rect x="100.0" y="563.0" width="420" height="64" fill="#f5f3ff" stroke="#1e293b" stroke-width="2"/>
+<line x1="114.0" y1="563.0" x2="114.0" y2="627.0" stroke="#1e293b" stroke-width="2"/>
+<line x1="506.0" y1="563.0" x2="506.0" y2="627.0" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="589.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">find_max_pos(a, n, m, &amp;max_i, &amp;max_j)</text>
+<text x="310" y="609.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Поиск индексов максимального элемента</text>
+<polygon points="138.0,671.0 518.0,671.0 482.0,729.0 102.0,729.0" fill="#f0fdf4" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="694.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Вывод значения максимума</text>
+<text x="310" y="714.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">и индексов (max_i, max_j)</text>
+<rect x="100.0" y="773.0" width="420" height="64" fill="#f5f3ff" stroke="#1e293b" stroke-width="2"/>
+<line x1="114.0" y1="773.0" x2="114.0" y2="837.0" stroke="#1e293b" stroke-width="2"/>
+<line x1="506.0" y1="773.0" x2="506.0" y2="837.0" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="799.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">swap_rows(a, m, 0, max_i)</text>
+<text x="310" y="819.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Обмен строки 0 и строки max_i</text>
+<rect x="100.0" y="878.0" width="420" height="64" fill="#f5f3ff" stroke="#1e293b" stroke-width="2"/>
+<line x1="114.0" y1="878.0" x2="114.0" y2="942.0" stroke="#1e293b" stroke-width="2"/>
+<line x1="506.0" y1="878.0" x2="506.0" y2="942.0" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="904.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">swap_cols(a, n, 0, max_j)</text>
+<text x="310" y="924.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Обмен столбца 0 и столбца max_j</text>
+<polygon points="138.0,987.0 518.0,987.0 482.0,1043.0 102.0,1043.0" fill="#f0fdf4" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="1019.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Вывод итоговой матрицы a</text>
+<rect x="210.0" y="1091.0" width="200" height="48" rx="24.0" ry="24.0" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+<text x="310" y="1119.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Конец</text>
+<polyline points="310,79 310,117" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,173 310,212" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,308 310,353" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="480,260 603,260" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="720,291 720,1115 410,1115" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,417 310,462" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,518 310,563" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,627 310,671" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,729 310,773" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,837 310,878" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,942 310,987" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="310,1043 310,1091" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="322" y="328" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#1e293b">Да</text>
+<text x="495" y="249" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#1e293b">Нет</text>
+</svg>
